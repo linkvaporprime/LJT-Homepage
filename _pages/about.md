@@ -11,7 +11,7 @@ redirect_from:
 
 I am Junteng Liu, a first-year Ph.D. candidate in Computer Science at the **Hong Kong University of Science and Technology (HKUST)**, where I am a member of the **HKUST NLP Group** advised by **Professor Junxian He**. I graduated with a **B.Eng.** from **Shanghai Jiao Tong University (SJTU)** in June 2024.
 
-My research focuses on **natural language processing** and **machine learning**. I am broadly interested in large language models and their reasoning, truthfulness, and safety.
+My research focuses on **natural language processing** and **machine learning**.
 
 ## Research Interests
 
@@ -38,10 +38,10 @@ My research focuses on **natural language processing** and **machine learning**.
 
 - **SynLogic: Synthesizing Verifiable Reasoning Data at Scale for Learning Logical Reasoning and Beyond.** arXiv preprint, 2025. **Junteng Liu** (first author); Yuanxiang Fan, Zhuo Jiang, Han Ding, Yongyi Hu, Chi Zhang, Yiqi Shi, Shitong Weng, Aili Chen, Shiqi Chen, Yunan Huang, Mozhi Zhang, Pengyu Zhao, Junjie Yan, Junxian He.
 - **On the Perception Bottleneck of VLMs for Chart Understanding.** arXiv preprint, 2025. **Junteng Liu** (first author); Weihao Zeng, Xiwen Zhang, Yijun Wang, Zifei Shan, Junxian He.
-- **On the Universal Truthfulness Hyperplane Inside LLMs.** *Proceedings of EMNLP 2024*, 2024. **Junteng Liu** (first author); Shiqi Chen, Yu Cheng, Junxian He.
-- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.** *Proceedings of ICML 2024*, 2024. Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
-- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.** *Advances in Neural Information Processing Systems 36 (NeurIPS 2023)*, 2023. Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
-- **Composing Parameter-Efficient Modules with Arithmetic Operations.** *Advances in Neural Information Processing Systems 36 (NeurIPS 2023)*, 2023. Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He.
+- **On the Universal Truthfulness Hyperplane Inside LLMs.** *EMNLP 2024*, 2024. **Junteng Liu** (first author); Shiqi Chen, Yu Cheng, Junxian He.
+- **In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation.** *ICML 2024*, 2024. Shiqi Chen, Miao Xiong, **Junteng Liu**, Zhengxuan Wu, Teng Xiao, Siyang Gao, Junxian He.
+- **C-Eval: A Multi-Level Multi-Discipline Chinese Evaluation Suite for Foundation Models.** *NeurIPS 2023*, 2023. Yuzhen Huang, Yuzhuo Bai, Zhihao Zhu, Junlei Zhang, Jinghan Zhang, Tangjun Su, **Junteng Liu**, Chuancheng Lv, Yikai Zhang, Jiayi Lei, Yao Fu, Maosong Sun, Junxian He.
+- **Composing Parameter-Efficient Modules with Arithmetic Operations.** *NeurIPS 2023*, 2023. Jinghan Zhang, Shiqi Chen, **Junteng Liu**, Junxian He.
 
 ## Contact
 
