@@ -1,1 +1,1 @@
-size test file
+excerpt_separator: "\n\n"
