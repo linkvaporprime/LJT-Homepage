@@ -1,2 +1,0 @@
-allowedFields          : ['name', 'email', 'url', 'message']
-comments: ["<!-- ", " -->"]
