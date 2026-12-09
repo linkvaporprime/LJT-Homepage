@@ -1,11 +1,2 @@
-# Basic Site Settings
-locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
-title                    : "Junteng Liu"
-title_separator          : "-"
-name                     : &name "Junteng Liu"
-description              : &description "Junteng Liu's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
-url                      : https://linkvaporprime.github.io # The base hostname and protocol for your site e.g. the github pages url,
-                                                           # or if you already have some other page hosted on Github then use the github pages url with repo name
-baseurl                  : "/LJT-Homepage" # the subpath of your site, e.g. "/blog"
-repository               : "linkvaporprime/LJT-Homepage"
+allowedFields          : ['name', 'email', 'url', 'message']
+comments: ["<!-- ", " -->"]
